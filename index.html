@@ -1,0 +1,684 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>SV Hotels | Multi Cuisine Restaurant</title>
+  <meta name="description" content="SV Hotels, Addanki. Explore our menu, order food on WhatsApp and reserve your table.">
+  <meta name="theme-color" content="#090807">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+
+<body>
+
+<!-- LOADER -->
+<div id="loader" aria-hidden="true">
+  <span class="loader-mark">SV HOTELS</span>
+</div>
+
+<!-- HEADER -->
+<header id="header" class="header">
+
+  <a href="#home" class="wordmark" id="wordmark">
+    SV <em>HOTELS</em>
+  </a>
+
+  <nav id="nav" class="nav" aria-label="Main navigation">
+    <a href="#home">Home</a>
+    <a href="#story">About Us</a>
+    <a href="#menu">Menu</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#reservations">Reservations</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <div class="head-actions">
+
+    <a href="#reservations" class="btn btn-ghost btn-sm hide-sm">
+      Book Table
+    </a>
+
+    <button id="cartBtn" class="cart-btn" aria-label="Open cart">
+      <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5">
+        <path d="M5 7h14l-1.2 12H6.2L5 7Z"/>
+        <path d="M9 7a3 3 0 0 1 6 0"/>
+      </svg>
+      <span id="cartCount" class="cart-count">0</span>
+    </button>
+
+    <button id="navToggle" class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">
+      <span></span>
+      <span></span>
+    </button>
+
+  </div>
+</header>
+
+
+<main>
+
+<!-- HERO SECTION -->
+<section id="home" class="hero">
+
+  <div class="collage" id="collage" aria-hidden="true"></div>
+
+  <div class="hero-overlay"></div>
+
+  <div class="hero-text">
+
+    <p class="label reveal">
+      WELCOME TO SV HOTELS · ADDANKI
+    </p>
+
+    <h1 class="display reveal">
+      A Taste of<br>
+      <em>Tradition</em><br>
+      &amp; Excellence.
+    </h1>
+
+    <p class="lead reveal">
+      Experience delicious flavours, authentic spices and memorable dining.
+      From our kitchen to your table, every meal is prepared with care.
+    </p>
+
+    <div class="cta-row reveal">
+      <a href="#menu" class="btn btn-gold">Explore Our Menu</a>
+      <a href="#reservations" class="btn btn-ghost">Book a Table</a>
+    </div>
+
+    <div class="hero-details reveal">
+      <span>OPEN 24 HOURS</span>
+      <span class="hero-dot"></span>
+      <span>ADDANKI, ANDHRA PRADESH</span>
+    </div>
+
+    <a href="#story" class="scroll-ind" aria-label="Scroll down">
+      <span></span>
+      Discover More
+    </a>
+
+  </div>
+
+  <div class="hero-bottom">
+    <span>GOOD FOOD. GOOD MOMENTS.</span>
+    <span>SV HOTELS · EST. EXPERIENCE</span>
+  </div>
+
+</section>
+
+
+<!-- ABOUT / STORY -->
+<section id="story" class="story section">
+
+  <div class="story-grid">
+
+    <figure class="story-img reveal">
+
+      <div class="story-frame">
+
+        <div class="photo">
+          <img
+            id="storyImg"
+            src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?auto=format&fit=crop&w=1000&q=85"
+            alt="SV Hotels restaurant ambience"
+            loading="lazy"
+          >
+        </div>
+
+        <svg class="frame-art" viewBox="0 0 403 262" preserveAspectRatio="none" aria-hidden="true">
+          <defs>
+            <linearGradient id="goldA" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#8c6a3f"/>
+              <stop offset=".35" stop-color="#f3e2b3"/>
+              <stop offset=".6" stop-color="#c9a96a"/>
+              <stop offset="1" stop-color="#7a5a30"/>
+            </linearGradient>
+          </defs>
+
+          <polygon points="190,14 340,84 394,246 386,246 335,92 196,18" fill="#b9b4aa" opacity=".85"/>
+          <polygon points="14,132 112,246 104,246 14,146" fill="#b9b4aa" opacity=".85"/>
+          <polygon points="175,0 372,55 403,258 387,226 365,74 192,12" fill="url(#goldA)"/>
+          <polygon points="0,98 48,216 128,260 22,244 0,172" fill="url(#goldA)"/>
+          <polygon points="14,14 190,14 335,90 388,243 110,243 14,132" fill="none" stroke="#c9a96a" stroke-opacity=".5"/>
+        </svg>
+
+      </div>
+
+      <figcaption>SV Hotels · Addanki</figcaption>
+
+    </figure>
+
+
+    <div class="story-copy reveal">
+
+      <p class="label">ABOUT SV HOTELS</p>
+
+      <h2 class="h2">
+        More Than Food.<br>
+        A <em>Memorable Experience.</em>
+      </h2>
+
+      <p>
+        Welcome to SV Hotels, Addanki. Discover a wide variety of
+        delicious dishes, refreshing beverages and satisfying meals.
+        Whether you are dining with family, meeting friends or ordering
+        from home, we look forward to serving you.
+      </p>
+
+      <div class="pillars">
+
+        <div>
+          <h3>Quality</h3>
+          <p>Food prepared with care.</p>
+        </div>
+
+        <div>
+          <h3>Variety</h3>
+          <p>A wide range of menu choices.</p>
+        </div>
+
+        <div>
+          <h3>Hospitality</h3>
+          <p>Service with a welcoming touch.</p>
+        </div>
+
+      </div>
+
+      <a href="#menu" class="text-link">Explore Our Menu ↗</a>
+
+    </div>
+
+  </div>
+
+</section>
+
+
+<!-- MENU SECTION -->
+<section id="menu" class="menu section">
+
+  <div class="section-head reveal">
+    <p class="label">EXPLORE OUR MENU</p>
+    <h2 class="h2">
+      Discover Your <em>Favourite</em>
+    </h2>
+    <p class="note">
+      Explore our categories and choose your favourite dishes.
+    </p>
+  </div>
+
+  <div class="tabs" id="menuTabs" role="tablist" aria-label="Menu categories"></div>
+
+  <div class="menu-grid" id="menuGrid" aria-live="polite"></div>
+
+</section>
+
+
+<!-- ORDER JOURNEY -->
+<section class="status section" id="status">
+
+  <div class="section-head reveal">
+    <p class="label">ORDER WITH EASE</p>
+    <h2 class="h2">
+      From Our Kitchen <em>To You</em>
+    </h2>
+    <p class="note">
+      Place your order through WhatsApp and coordinate directly with our restaurant.
+    </p>
+  </div>
+
+  <ol class="steps" id="steps">
+    <li>Order Received</li>
+    <li>Order Accepted</li>
+    <li>Preparing Your Food</li>
+    <li>Ready for Pickup</li>
+    <li>Out for Delivery</li>
+    <li>Delivered</li>
+  </ol>
+
+  <div class="center">
+    <button class="btn btn-ghost" id="demoStatus">
+      View Order Journey
+    </button>
+  </div>
+
+</section>
+
+
+<!-- GALLERY -->
+<section id="gallery" class="gallery section">
+
+  <div class="section-head reveal">
+    <p class="label">OUR GALLERY</p>
+    <h2 class="h2">
+      A Glimpse of <em>Our Experience</em>
+    </h2>
+  </div>
+
+  <div class="gal-grid" id="galGrid"></div>
+
+</section>
+
+
+<!-- TESTIMONIALS -->
+<section class="testi section">
+
+  <div class="section-head reveal">
+    <p class="label">CUSTOMER EXPERIENCE</p>
+    <h2 class="h2">
+      Moments Worth <em>Remembering</em>
+    </h2>
+    <p class="note">
+      Customer review section. Add verified customer reviews before publishing.
+    </p>
+  </div>
+
+  <div class="testi-grid">
+
+    <blockquote class="reveal">
+      <div class="stars">★★★★★</div>
+      <p>Enjoy a variety of dishes and a welcoming dining experience.</p>
+      <cite>SV Hotels</cite>
+    </blockquote>
+
+    <blockquote class="reveal big">
+      <div class="stars">★★★★★</div>
+      <p>Good food brings people together. We look forward to welcoming you.</p>
+      <cite>SV Hotels</cite>
+    </blockquote>
+
+    <blockquote class="reveal">
+      <div class="stars">★★★★★</div>
+      <p>Visit us and discover your favourite flavours.</p>
+      <cite>SV Hotels</cite>
+    </blockquote>
+
+  </div>
+
+</section>
+
+
+<!-- RESERVATIONS -->
+<section id="reservations" class="reserve section">
+
+  <div class="reserve-box reveal">
+
+    <p class="label">TABLE RESERVATIONS</p>
+
+    <h2 class="h2">
+      Your Table Is <em>Waiting</em>
+    </h2>
+
+    <p>
+      Planning a family dinner or a get-together?
+      Contact SV Hotels to enquire about table availability.
+    </p>
+
+    <div class="cta-row center">
+      <a href="#" id="reserveWa" class="btn btn-gold" target="_blank" rel="noopener">
+        Reserve on WhatsApp
+      </a>
+
+      <a href="#" id="reserveTel" class="btn btn-ghost">
+        Call Now
+      </a>
+    </div>
+
+  </div>
+
+</section>
+
+</main>
+
+
+<!-- FOOTER -->
+<footer id="contact" class="footer">
+
+  <div class="foot-grid">
+
+    <div>
+
+      <a href="#home" class="wordmark big">
+        SV <em>HOTELS</em>
+      </a>
+
+      <p class="muted">
+        Delicious food. Memorable moments.
+        Visit SV Hotels, Addanki.
+      </p>
+
+      <form id="newsletter" class="news" novalidate>
+        <label for="newsEmail" class="sr">Email</label>
+        <input id="newsEmail" type="email" placeholder="Your email" required>
+        <button class="btn btn-gold btn-sm">Subscribe</button>
+        <small id="newsMsg" role="status"></small>
+      </form>
+
+    </div>
+
+
+    <div>
+
+      <h4>Visit Us</h4>
+
+      <p id="fAddress"></p>
+
+      <p>
+        <a id="fPhone" href="#"></a>
+      </p>
+
+      <p id="fEmail" hidden></p>
+
+      <p>
+        <a id="fWa" href="#" target="_blank" rel="noopener">
+          Chat on WhatsApp
+        </a>
+      </p>
+
+    </div>
+
+
+    <div>
+
+      <h4>Opening Hours</h4>
+
+      <p id="fHours"></p>
+
+      <h4 class="mt">Find Us</h4>
+
+      <p>
+        <a id="mapLink" class="map-link" href="#" target="_blank" rel="noopener">
+          Open Google Maps ↗
+        </a>
+      </p>
+
+    </div>
+
+
+    <div class="map-col">
+
+      <h4>Our Location</h4>
+
+      <div class="map">
+        <iframe
+          id="mapFrame"
+          title="SV Hotels location on Google Maps"
+          src="https://www.google.com/maps?q=SV%20Hotels%20Addanki%20Andhra%20Pradesh&output=embed"
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+          allowfullscreen>
+        </iframe>
+      </div>
+
+    </div>
+
+  </div>
+
+  <p class="copy">
+    © <span id="year"></span> SV Hotels · Addanki, Andhra Pradesh.
+  </p>
+
+</footer>
+
+
+<!-- CART OVERLAY -->
+<div id="overlay" class="overlay" hidden></div>
+
+
+<!-- CART DRAWER -->
+<aside id="drawer" class="drawer" aria-label="Shopping cart" aria-hidden="true">
+
+  <div class="drawer-head">
+
+    <h3 id="drawerTitle">Your Cart</h3>
+
+    <button id="closeDrawer" class="icon-btn" aria-label="Close cart">
+      ✕
+    </button>
+
+  </div>
+
+
+  <!-- CART VIEW -->
+  <div id="cartView" class="view">
+
+    <div id="cartItems" class="cart-items"></div>
+
+    <div class="cart-foot" id="cartFoot">
+
+      <fieldset class="type-switch" id="typeSwitch">
+
+        <legend>Order Type</legend>
+
+        <label>
+          <input type="radio" name="otype" value="delivery" checked>
+          <span>Home Delivery</span>
+        </label>
+
+        <label>
+          <input type="radio" name="otype" value="takeaway">
+          <span>Takeaway</span>
+        </label>
+
+        <label>
+          <input type="radio" name="otype" value="dinein">
+          <span>Dine-in Pre-order</span>
+        </label>
+
+      </fieldset>
+
+      <p id="typeNote" class="note"></p>
+
+      <dl class="sums">
+
+        <div>
+          <dt>Subtotal</dt>
+          <dd id="sumSub"></dd>
+        </div>
+
+        <div id="rowDel">
+          <dt>Delivery</dt>
+          <dd id="sumDel"></dd>
+        </div>
+
+        <div class="total">
+          <dt>Total</dt>
+          <dd id="sumTotal"></dd>
+        </div>
+
+      </dl>
+
+      <button id="checkoutBtn" class="btn btn-gold block">
+        Proceed to Checkout
+      </button>
+
+    </div>
+
+  </div>
+
+
+  <!-- CHECKOUT VIEW -->
+  <div id="checkoutView" class="view" hidden>
+
+    <form id="orderForm" novalidate>
+
+      <button type="button" id="backBtn" class="link-btn">
+        ← Back to Cart
+      </button>
+
+      <p class="badge" id="coType"></p>
+
+
+      <div class="field">
+        <label for="cName">Full Name</label>
+        <input id="cName" autocomplete="name">
+        <small class="err" data-err="name"></small>
+      </div>
+
+
+      <div class="field">
+        <label for="cMobile">Mobile Number</label>
+        <input id="cMobile" inputmode="tel" autocomplete="tel" placeholder="10-digit mobile number">
+        <small class="err" data-err="mobile"></small>
+      </div>
+
+
+      <!-- DELIVERY ADDRESS -->
+      <div data-group="delivery">
+
+        <div class="two">
+
+          <div class="field">
+            <label for="cHouse">House / Flat No.</label>
+            <input id="cHouse">
+            <small class="err" data-err="house"></small>
+          </div>
+
+          <div class="field">
+            <label for="cStreet">Street / Area</label>
+            <input id="cStreet">
+            <small class="err" data-err="street"></small>
+          </div>
+
+        </div>
+
+
+        <div class="two">
+
+          <div class="field">
+            <label for="cCity">City</label>
+            <input id="cCity" value="Addanki">
+            <small class="err" data-err="city"></small>
+          </div>
+
+          <div class="field">
+            <label for="cState">State</label>
+            <input id="cState" value="Andhra Pradesh">
+            <small class="err" data-err="state"></small>
+          </div>
+
+        </div>
+
+
+        <div class="two">
+
+          <div class="field">
+            <label for="cPin">PIN Code</label>
+            <input id="cPin" inputmode="numeric" maxlength="6" value="523201">
+            <small class="err" data-err="pin"></small>
+          </div>
+
+          <div class="field">
+            <label for="cLandmark">Landmark</label>
+            <input id="cLandmark">
+          </div>
+
+        </div>
+
+      </div>
+
+
+      <!-- DATE AND TIME -->
+      <div data-group="datetime" hidden>
+
+        <div class="two">
+
+          <div class="field">
+            <label for="cDate" id="dateLabel">Date</label>
+            <input id="cDate" type="date">
+            <small class="err" data-err="date"></small>
+          </div>
+
+          <div class="field">
+            <label for="cTime" id="timeLabel">Time</label>
+            <input id="cTime" type="time">
+            <small class="err" data-err="time"></small>
+          </div>
+
+        </div>
+
+      </div>
+
+
+      <!-- DINE IN -->
+      <div data-group="dinein" hidden>
+
+        <div class="field">
+          <label for="cGuests">Number of Guests</label>
+          <input id="cGuests" type="number" min="1" max="20" value="2">
+          <small class="err" data-err="guests"></small>
+        </div>
+
+      </div>
+
+
+      <div class="field">
+        <label for="cNotes" id="notesLabel">Instructions</label>
+        <textarea id="cNotes" rows="3" placeholder="Any special instructions?"></textarea>
+      </div>
+
+
+      <!-- PAYMENT -->
+      <div class="pay">
+
+        <strong>Payment: Cash on Delivery</strong>
+
+        <p id="payNote">
+          Pay with cash when your order is delivered.
+        </p>
+
+      </div>
+
+
+      <div class="mini-sum" id="miniSum"></div>
+
+
+      <button type="submit" id="waBtn" class="btn wa-btn block">
+
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true">
+          <path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.8 14.2c-.2.7-1.4 1.3-2 1.4-.5.1-1.2.1-3.7-.9-3.1-1.3-5-4.4-5.2-4.6-.1-.2-1.2-1.6-1.2-3s.8-2.1 1-2.4c.3-.3.6-.3.8-.3h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .5l-.4.6c-.2.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.1 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.8-1c.2-.3.4-.2.6-.1l2 1c.3.1.5.2.5.3.1.2.1.8-.1 1.5Z"/>
+        </svg>
+
+        Place Order on WhatsApp
+
+      </button>
+
+      <p id="waStatus" class="wa-status" role="status" hidden></p>
+
+      <p class="note">
+        Your order is submitted only after you press Send inside WhatsApp.
+      </p>
+
+    </form>
+
+  </div>
+
+</aside>
+
+
+<!-- IMAGE LIGHTBOX -->
+<div id="lightbox" class="lightbox" hidden role="dialog" aria-modal="true" aria-label="Image viewer">
+
+  <button class="lb-close" id="lbClose" aria-label="Close">✕</button>
+
+  <button class="lb-nav prev" id="lbPrev" aria-label="Previous">‹</button>
+
+  <img id="lbImg" alt="">
+
+  <button class="lb-nav next" id="lbNext" aria-label="Next">›</button>
+
+</div>
+
+
+<!-- TOAST -->
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+</body>
+</html>
